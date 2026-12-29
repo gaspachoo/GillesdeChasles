@@ -14,7 +14,6 @@ Application web fullstack pour afficher et gérer des poèmes, réflexions et au
 
 - Node.js 20+ et npm
 - Java 17+
-- PostgreSQL 15+
 - Gradle (inclus via wrapper)
 
 ### 1. Configurer les variables d'environnement
@@ -34,15 +33,7 @@ docker-compose down
 ```
 
 ### OU Démarrage local
-
-#### Démarrer PostgreSQL
-
-Assurez-vous que PostgreSQL est lancé avec la configuration suivante :
-- Base de données : `postgres`
-- Utilisateur : `postgres`
-- Mot de passe : `temppasswd` (ou celle dans `.env`)
-- Port : `5432`
-
+La base de données SQLite est créée automatiquement au premier démarrage du backend.
 **Note** : Vous n'avez pas besoin de créer les tables manuellement ! 
 Spring Boot avec `spring.jpa.hibernate.ddl-auto=update` crée automatiquement toutes les tables au premier démarrage.
 
